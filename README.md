@@ -185,7 +185,6 @@ INSERT IGNORE INTO products (id, category_id, name, description, price, status, 
 (6, 3, 'Tarta de verdura', '1 porción', 3200.00, 'outOfSale', 'No se vende hoy'); -- Simula el estado gris
 
 -- Insertar Administradores (Héctor y Asistente)
--- Nota: En un sistema real, el password_hash debe ser encriptado (ej: bcrypt). Para el MVP lo dejamos simple.
 INSERT IGNORE INTO users (dni, name, email, password_hash, role) VALUES 
 ('12345678', 'Héctor', 'hector@buffet.com', '123456', 'admin'),
 ('87654321', 'Asistente', 'asistente@buffet.com', '123456', 'admin');
